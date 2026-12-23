@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/36738010/README.md)
-# 3D STEP CAD 檢視與分析工作台（CEI CED RF v0.8）
+# 3D STEP CAD 檢視與分析工作台（v0.8）
 
 一套 **100% 本機離線執行**、採用 **免費且可商業使用開源套件** 建置的 **3D STEP CAD 檢視與分析桌面工作台**。介面參考 Creo Parametric 與 Glovius 風格（淺灰白工程 Ribbon 工具列 + 藍灰漸層 / 可自訂任意色 3D 視埠），並提供完整的全繁體中文操作體驗。
 
